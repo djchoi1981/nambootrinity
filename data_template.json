@@ -1,0 +1,83 @@
+{
+  "schedules": [
+    {
+      "id": "sample-schedule-1",
+      "title": "부모학교 개강 모임",
+      "date": "2026-06-13",
+      "activityType": "모임",
+      "description": "2026년도 부모학교 개강 예배 및 오리엔테이션"
+    },
+    {
+      "id": "sample-schedule-2",
+      "title": "가족 봄 소풍 체험학습",
+      "date": "2026-06-27",
+      "activityType": "체험학습",
+      "description": "어린이 대공원 가족 동반 야외 체험활동"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "sample-tx-1",
+      "date": "2026-06-13",
+      "type": "입금",
+      "category": "교회지원",
+      "amount": 500000,
+      "memo": "교회 상반기 부모학교 운영 지원금",
+      "eventId": "sample-schedule-1"
+    },
+    {
+      "id": "sample-tx-2",
+      "date": "2026-06-13",
+      "type": "지출",
+      "category": "다과비",
+      "amount": 45000,
+      "memo": "개강 오리엔테이션 음료 및 샌드위치",
+      "eventId": "sample-schedule-1"
+    },
+    {
+      "id": "sample-tx-3",
+      "date": "2026-06-15",
+      "type": "입금",
+      "category": "회비",
+      "amount": 30000,
+      "memo": "홍길동 회비 납부",
+      "eventId": ""
+    },
+    {
+      "id": "sample-tx-4",
+      "date": "2026-06-20",
+      "type": "입금",
+      "category": "찬조",
+      "amount": 100000,
+      "memo": "김철수 집사님 간식 찬조금",
+      "eventId": ""
+    },
+    {
+      "id": "sample-tx-5",
+      "date": "2026-06-27",
+      "type": "지출",
+      "category": "입장료",
+      "amount": 120000,
+      "memo": "대공원 동물원 단체 입장권 구매",
+      "eventId": "sample-schedule-2"
+    },
+    {
+      "id": "sample-tx-6",
+      "date": "2026-06-27",
+      "type": "지출",
+      "category": "교통비",
+      "amount": 80000,
+      "memo": "이동용 버스 대절 유류비 보조",
+      "eventId": "sample-schedule-2"
+    },
+    {
+      "id": "sample-tx-7",
+      "date": "2026-06-27",
+      "type": "지출",
+      "category": "식대",
+      "amount": 220000,
+      "memo": "참가 가족 단체 점심 식사 대금",
+      "eventId": "sample-schedule-2"
+    }
+  ]
+}
